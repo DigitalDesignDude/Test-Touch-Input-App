@@ -1,0 +1,14 @@
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp.csproj.AssemblyReference.cache
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\MainWindow.baml
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\MainWindow.g.cs
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\App.g.cs
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp_MarkupCompile.cache
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp.g.resources
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp.Properties.Resources.resources
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp.csproj.GenerateResource.cache
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp.csproj.CoreCompileInputs.cache
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\bin\Debug\TestTouchInputApp.exe.config
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\bin\Debug\TestTouchInputApp.exe
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\bin\Debug\TestTouchInputApp.pdb
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp.exe
+C:\Users\Antho\Documents\Visual Studio Projects\TestTouchInputApp\TestTouchInputApp\obj\Debug\TestTouchInputApp.pdb
